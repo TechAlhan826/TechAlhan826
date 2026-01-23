@@ -16,6 +16,9 @@
   <a href="https://www.linkedin.com/in/techalhan826/" target="_blank">
     <img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin2.svg" alt="Mohammed Alhan | LinkedIn" />
   </a>
+  <a href="https://leetcode.com/u/TechnicalAlhan826/" target="_blank">
+    <img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LeetCode/leetcode2.svg" alt="Mohammed Alhan | LeetCode" />
+  </a>
   <a href="https://github.com/TechAlhan826" target="_blank">
     <img align="right" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github2.svg" alt="Mohammed Alhan | GitHub" />
   </a>
@@ -34,14 +37,21 @@
 - 🔐 Passionate about **OWASP Security** and **Clean Code Architecture**
 
 <br/>
+
 <p align="left">
+
 <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="15"> &ensp; <b> Things I code with</b><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
+
 [![My Skills](https://skillicons.dev/icons?i=nodejs,js,ts,react,nextjs,python,fastapi,mongodb,postgresql,aws,docker,redis,git,github,express,tailwind,postman,vscode,vercel,bash,linux,c,cpp)](https://techyalhan.com)
+
 </b><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
+
 <!--START_SECTION:waka-->
+
 ```txt
 No activity tracked
 ```
+
 <!--END_SECTION:waka-->
 <div align="center">
   <picture>
